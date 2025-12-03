@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "newspaper_name": "Dainik Amader Shomoy",
+        "title": "ফুলকোর্ট সভা ডেকেছেন প্রধান বিচারপতি",
+        "link": "https://www.dainikamadershomoy.com/details/019ab438ff82",
+        "published_time": "২৪ নভেম্বর ২০২৫, ১০:৫৭ এএম",
+        "scrape_id": 1
+    },
+    {
+        "id": 2,
+        "newspaper_name": "Dainik Amader Shomoy",
+        "title": "দিনের তাপমাত্রা অপরিবর্তিত থাকবে, জানাল অধিদপ্তর",
+        "link": "https://www.dainikamadershomoy.com/details/019ab4326254",
+        "published_time": "২৪ নভেম্বর ২০২৫, ১০:৪৯ এএম",
+        "scrape_id": 1
+    },
+    {
+        "id": 3,
+        "newspaper_name": "Dainik Amader Shomoy",
+        "title": "দেশে কত দামে আজ বিক্রি হচ্ছে স্বর্ণ",
+        "link": "https://www.dainikamadershomoy.com/details/019ab430722f",
+        "published_time": "২৪ নভেম্বর ২০২৫, ১০:৪৭ এএম",
+        "scrape_id": 1
+    },
+    {
+        "id": 4,
+        "newspaper_name": "Dainik Amader Shomoy",
+        "title": "ঢাকা ত্যাগ করেছেন ভুটানের প্রধানমন্ত্রী",
+        "link": "https://www.dainikamadershomoy.com/details/019ab4132ff4",
+        "published_time": "২৪ নভেম্বর ২০২৫, ১০:১৫ এএম",
+        "scrape_id": 1
+    },
+    {
+        "id": 5,
+        "newspaper_name": "Dainik Amader Shomoy",
+        "title": "ইতিহাস গড়ে ফাইনালে মায়ামি",
+        "link": "https://www.dainikamadershomoy.com/details/019ab3fd4d1d",
+        "published_time": "২৪ নভেম্বর ২০২৫, ০৯:৫১ এএম",
+        "scrape_id": 1
+    },
+    {
+        "id": 21,
+        "newspaper_name": "Bhorer Kagoj",
+        "title": "সাগরে আরেকটি লঘুচাপ সৃষ্টির আভাস",
+        "link": "https://www.bhorerkagoj.com/weather/775727",
+        "published_time": "৪৫ মিনিট আগে",
+        "scrape_id": 1
+    },
+    {
+        "id": 22,
+        "newspaper_name": "Bhorer Kagoj",
+        "title": "রাজধানীতে বেড়েছে শীতের আমেজ",
+        "link": "https://www.bhorerkagoj.com/weather/775726",
+        "published_time": "২ ঘণ্টা আগে",
+        "scrape_id": 1
+    },
+    {
+        "id": 23,
+        "newspaper_name": "Bhorer Kagoj",
+        "title": "ঢাকা ছাড়লেন ভুটানের প্রধানমন্ত্রী শেরিং তোবগে",
+        "link": "https://www.bhorerkagoj.com/national/775725",
+        "published_time": "২ ঘণ্টা আগে",
+        "scrape_id": 1
+    },
+    {
+        "id": 24,
+        "newspaper_name": "Bhorer Kagoj",
+        "title": "২৭ নভেম্বর ফুলকোর্ট সভা ডেকেছেন প্রধান বিচারপতি",
+        "link": "https://www.bhorerkagoj.com/law-justice/775724",
+        "published_time": "২ ঘণ্টা আগে",
+        "scrape_id": 1
+    },
+    {
+        "id": 25,
+        "newspaper_name": "Bhorer Kagoj",
+        "title": "হাইকোর্টের পূর্ণাঙ্গ রায় মেজর সিনহা হত্যার মূল পরিকল্পনাকারী ওসি প্রদীপ, গুলি করেন লিয়াকত",
+        "link": "https://www.bhorerkagoj.com/national/775723",
+        "published_time": "১৪ ঘণ্টা আগে",
+        "scrape_id": 1
+    }
+]

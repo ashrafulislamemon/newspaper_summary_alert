@@ -84,7 +84,9 @@ from amarsomy import scrape_amadershomoy
 from bhorer_kagoj import scrape_bhorerkagoj
 from ittefaq import scrape_ittefaq
 from samakal import scrape_samakal
-
+from bbc_scraper import scrape_BBC
+from gurdian_scrapper import  scrape_the_gurdian
+from aljazeera_scrapper import scrape_aljazeera
 from save_news import save_news_to_db
 from database import SessionLocal, insert_database
 from model import LatestNews
@@ -97,6 +99,10 @@ def scrap_and_summarize():
         ("Bhorer Kagoj",        "https://www.bhorerkagoj.com/latest",             scrape_bhorerkagoj),
         ("Ittefaq",             "https://www.ittefaq.com.bd/latest-news",         scrape_ittefaq),
         ("Samakal",             "https://samakal.com/latest/news",                scrape_samakal),
+        ("BBC",                "https://www.bbc.com/",                            scrape_BBC),
+        ("The Gurdian",        "https://www.theguardian.com/international",       scrape_the_gurdian),
+        ("Aljazeera",          "https://www.aljazeera.com/",                      scrape_aljazeera)
+        
     ]
 
     # -----------------------
